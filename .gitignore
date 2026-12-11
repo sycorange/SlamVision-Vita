@@ -1,0 +1,12 @@
+build/
+elf-archive/
+*.rgba
+tests/big.bin
+tests/th
+tests/tb
+tests/tx
+tests/ts
+tests/ts_tsan
+tests/tg
+tests/tm
+tests/ip
